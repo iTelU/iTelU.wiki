@@ -3,10 +3,9 @@ Fitur ini digunakan untuk member yang akan melakukan login pada aplikasi iTelU.
 ## Fitur Registrasi
 Fitur ini digunakan untuk pengguna jika ingin melakukan registrasi untuk menjadi member dalam aplikasi iTelU.
 ## Fitur Beranda
-Fitur ini memudahkan pengguna aplikasi untuk memilih menu yang diinginkan, dalam aplikasi ini kami menyediakan 2 fitur yaitu fitur informasi makanan dan fitur loundry.
-## Fitur Makanan
-Fitur ini memudahkan pengguna untuk menemukan tempat makan di daerah Telkom University, dan dalam fitur ini juga menyediakan layanan untuk melakukan pesan delivery terhapap makanan yang diinginkan.
-## Fitur Loundry
-Fitur ini memudahkan pengguna untuk menemukan londry yang sesuai keinginan, dalam fitur ini juga disediakan perkiraan harga dari setiap tempat loundry.
+Terdapat 3 Tab, yaitu List Tempay makan, Transaksi, dan Profile 
+Fitur ini memudahkan pengguna aplikasi untuk memilih tempat makan yang diinginkan setelah itu baru dibawa ke halaman lain yang lebih detail yang berisikan letak dan menu tempat makan. 
+## Fitur Transaksi
+Fitur ini juga menyediakan layanan untuk melakukan pesan delivery terhapap makanan yang diinginkan. Terdapat list dari makanan yang kita pesan dan dapat berkomunikasi dengan penjual 
 ## Fitur Maps
-Fitur ini memudahkan pengguna untuk menemukan tempat makan atau tempat loundry yang diinginkan. 
+Fitur ini memudahkan pengguna untuk mengetahui letak tempat makan yang diinginkan. 
